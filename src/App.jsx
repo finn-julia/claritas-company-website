@@ -322,7 +322,7 @@ function ContactPage() {
               </div>
               <div>
                 <h4>Email</h4>
-                <p>info@BlueBeamElectric.com</p>
+                <p>info@Claritas.com</p>
               </div>
               <div>
                 <h4>Hours</h4>
