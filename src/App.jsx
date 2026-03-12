@@ -350,10 +350,10 @@ function ContactPage() {
                 Service Needed
                 <select defaultValue="">
                   <option value="" disabled>Select a service</option>
-                  <option>Structural demolition</option>
-                  <option>Interior / selective demolition</option>
-                  <option>Site preparation</option>
-                  <option>Debris removal & disposal</option>
+                  <option>Commercial Cleaning</option>
+                  <option>Industrial Cleaning</option>
+                  <option>Construction Cleaning</option>
+                  <option>Tenant & Interior Build-Out Cleaning</option>
                 </select>
               </label>
             </div>
