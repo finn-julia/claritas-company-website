@@ -146,7 +146,7 @@ function HomePage() {
         <div className="hero-copy">
           <p className="eyebrow">Where precision meets cleanliness</p>
           <h1>Professional Commercial Cleaning Services</h1>
-          <h2>Commercial Cleaning Built for Performance. Delivered with Precision.</h2>
+          <h2>Exceptional Cleaning. Safety First. Delivered On Schedule.</h2>
           <p className="hero-text">
             The Claritas Company provides professional cleaning services for commercial, industrial, construction, and property management environments. We help contractors, property owners, and facility managers keep spaces clean, safe, and ready for operation.
           </p>
@@ -180,16 +180,13 @@ function AboutPage() {
       <section className="section about-section">
         <div className="container section-intro">
           <p>
-            Shortly after arriving in the United States, our founder began working in the
-            construction trades, learning firsthand the discipline, craftsmanship, and
-            accountability required on demanding job sites. What began as long days on job sites evolved into a deep understanding of how commercial spaces must be cleaned, prepared, and maintained for businesses to operate efficiently.
+            The Claritas Company was created with a simple focus: providing dependable commercial cleaning services that help businesses operate in safe, well-maintained environments. From active construction projects to operating commercial facilities, we understand that clean, properly maintained spaces are essential to day-to-day operations.
           </p>
           <p>
-            The Claritas Company was formed to bring that field-earned experience into a company built around
-            reliability, technical expertise, and trust.
+          Our team brings years of hands-on experience working in demanding job site environments, where attention to detail, consistency, and accountability are critical. That background shaped a company built around reliability, professionalism, and doing the work the right way.
           </p>
           <p>
-            Today, The Claritas Company provides professional commercial cleaning services to public and private sector clients across commercial, industrial, construction, and property management environments.
+            Today, The Claritas Company provides commercial cleaning services for public and private sector clients across commercial facilities, industrial spaces, construction sites, and property management environments.
           </p>
         </div>
 
